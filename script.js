@@ -562,6 +562,18 @@ document.addEventListener('DOMContentLoaded', () => {
                 'Изогнутый экран: нет'
             ]
         },
+        monitor2: {
+            img: 'monitor2.jpg',
+            title: 'Монитор',
+            desc: 'Titan ARMY',
+            specs: [
+                'Диагональ: 27"',
+                'Разрешение: 1440x1080',
+                'Частота: 380 Гц',
+                'Тип матрицы: OLED',
+                'Изогнутый экран: нет'
+            ]
+        },
         pc: {
             img: 'pc.jpg',
             title: 'Компьютер',
